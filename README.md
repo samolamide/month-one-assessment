@@ -71,7 +71,7 @@ This Terraform configuration provisions a complete AWS infrastructure for TechCo
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/month-one-assessment.git
-cd month-one-assessment/terraform-assessment
+cd month-one-assessment
 ```
 
 ### 2. Create terraform.tfvars
